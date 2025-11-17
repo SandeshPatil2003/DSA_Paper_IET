@@ -1,0 +1,11 @@
+package com.example.binarytree;
+
+public class MyBST {
+	
+	Node root;
+	
+	class Node{
+		
+	}
+
+}

@@ -1,0 +1,36 @@
+package com.example.test;
+
+import java.util.Scanner;
+
+public class MyCharacterInsertionSort {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter array size :");
+		int s = sc.nextInt();
+		
+		char charArr []= new  char[s];
+		
+		System.out.println("Enter "+s+" chsrscters in array :");
+		
+		for(int i =0;i<charArr.length;i++) {
+			charArr[i]=sc.next().charAt(i);
+			
+		}
+		
+		sortcharArr(charArr);
+	}
+
+	private static void sortcharArr(char[] charArr) {
+		
+		for(int i =1;i<charArr.length;i++) {
+			int j = i-1;
+			int key = charArrj];
+			
+		}
+		
+		
+	}
+
+}

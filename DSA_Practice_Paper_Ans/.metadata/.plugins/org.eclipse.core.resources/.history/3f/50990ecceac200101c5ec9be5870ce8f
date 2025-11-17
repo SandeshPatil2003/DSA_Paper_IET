@@ -1,0 +1,101 @@
+package com.example.sorting;
+
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class StringArrayMQ {
+	
+	public static void main(String args[]) {
+		
+		Scanner sc = new Scanner(System.in);
+		
+		System.out.println("Enter size of string array.");
+		
+		int n = sc.nextInt();
+		String [] strArr=new String[n];
+		
+		System.out.println("Enter "+n+" strings.");
+		
+		
+		for(int i = 0;i<n;i++) {
+			System.out.print("Enter string "+(i+1)+" :");
+			strArr[i]=sc.next();
+		}
+		
+		String[] arrMerge = Arrays.copyOf(strArr, strArr.length);
+        String[] arrQuick = Arrays.copyOf(strArr, strArr.length);
+        
+        
+        System.out.println("------original array-----------");
+        System.out.println(Arrays.toString(strArr));
+        
+        
+       
+        
+        System.out.println("------Array sort using MergSort-------------------");
+        
+        mergSort(arrMerge);
+        
+        System.out.println(Arrays.toString(arrMerge));
+        
+        System.out.println("------Array sort using QuickSort-------------------");
+        quickSort(arrQuick,0,arrQuick.length-1);
+		
+        System.out.println(Arrays.toString(arrQuick));
+	}
+
+	private static void quickSort(String[] arrQuick, int low, int high) {
+		
+		if(low<high) {
+			int p= partition(arrQuick,low,high);
+			
+			quickSort(arrQuick,low,p-1);
+			quickSort(arrQuick,p+1,high);
+			
+		}
+			
+		
+		
+	}
+
+	private static int partition(String[] arrQuick, int low, int high) {
+		
+		int pivot = low;
+		int i = low;
+		int j = high;
+		
+		while(i<j) {
+			while(i<high  && arrQuick[i]>)
+		}
+		
+		
+		return 0;
+		
+//		String pivot = arrQuick[low];
+//		
+//		int i = low-1;
+//		
+//		for(int j =low;j<high;j++ ) {
+//			
+//			if(arrQuick[j].compareTo(pivot)<=0) {
+//				i++;
+//				String temp = arrQuick[i];
+//				arrQuick[i]=arrQuick[j];
+//				arrQuick[j]=temp;
+//				
+//			}
+//		}
+//	      String temp = arrQuick[i+1];
+//	      arrQuick[i+1] = arrQuick[high];
+//	      arrQuick[high] = temp;
+//
+//	        return i+1;
+
+	}
+
+	private static void mergSort(String[] arrMerge) {
+		// TODO Auto-generated method stub
+		
+	}
+
+}

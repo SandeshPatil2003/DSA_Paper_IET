@@ -1,0 +1,41 @@
+package com.employee.main;
+
+import com.employee.sort.Employee;
+
+public class TestEmployeeMain {
+	
+	public static void main(String args[]) {
+		
+		Employee e  = new Employee();
+		
+		new Employee(1, "Amit", 45000);
+	    new Employee(2, "Rohit", 75000);
+	    new Employee(3, "Neha", 32000);
+	    new Employee(4, "Priya", 91000);
+	    new Employee(5, "Sandesh", 60000);
+	    new Employee(6, "Karan", 28000);
+	    new Employee(7, "Meera", 50000);
+	    new Employee(8, "Pooja", 120000);
+	    new Employee(9, "Sagar", 38000);
+	    new Employee(10, "Nikita", 85000);
+	    new Employee(11, "Ramesh", 25000);
+	    new Employee(12, "Sonal", 70000);
+	    new Employee(13, "Jay", 150000);
+	    new Employee(14, "Vikas", 42000);
+	    new Employee(15, "Tina", 95000);
+	    
+	   System.out.println("----------------------------------------------------------");
+	   System.out.println();
+	   System.out.println("----------------------------------------------------------");
+	   System.out.println();
+	   System.out.println("----------------------------------------------------------");
+	    
+	    e.bubbleSortEmpArray();
+	    System.out.println("----------------------------------------------------------");
+	    System.out.println();
+	    System.out.println("----------------------------------------------------------");
+	    
+	    System.out.println();
+	}
+
+}

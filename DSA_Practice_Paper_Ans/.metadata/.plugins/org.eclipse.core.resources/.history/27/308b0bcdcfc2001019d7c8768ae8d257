@@ -1,0 +1,12 @@
+package com.example.sorting;
+
+public class StringArrayMQ {
+	
+	public static void main(String args[]) {
+		
+		Sca
+		int n = sc.nextInt();
+		String [] str=new String[n];
+	}
+
+}

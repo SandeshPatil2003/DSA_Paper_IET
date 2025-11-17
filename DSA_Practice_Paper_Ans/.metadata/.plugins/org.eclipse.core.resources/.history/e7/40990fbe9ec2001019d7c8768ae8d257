@@ -1,0 +1,54 @@
+package com.example.test;
+
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class MyArrayAddRec {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Enter size of array :");
+		int n = sc.nextInt();
+		int arr[] = new int[n];
+		
+		arr[0]=1;
+		arr[1]=2;
+		arr[2]=3;
+		arr[3]=4;
+		arr[4]=6;
+		System.out.println("Original array");
+		System.out.println(Arrays.toString(arr));
+		
+		for(int i = 0;i<arr.length;i++) {
+			int totalSum += arr[i];
+		}
+		for(int i = 0 ;i<arr.length;i++) {
+			int originalValue = arr[i];
+			int result = addArrayElements(arr,i,originalValue);
+			arr[i]=result;
+			
+		}
+		
+		System.out.println("Added array");
+		System.out.println(Arrays.toString(arr));
+
+	}
+
+	private static int addArrayElements(int[] arr, int i,int originalValue) {
+		int sum=0;
+		
+		int oldIndex=i-1;
+		for(int j = 0 ;j<arr.length;j++) {
+			if(i == j)
+				continue;
+			if(j == oldIndex) {
+				sum+=originalValue;
+				continue;
+			}
+			sum+=arr[j];
+		}
+		
+		return sum;
+	}
+
+}
